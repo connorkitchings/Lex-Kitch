@@ -1,4 +1,4 @@
-# Vibe Coding Template — AI Agent Context Brief
+# Lex-Kitch — AI Agent Context Brief
 
 > **Entry point for all AI sessions.** Read this first, then load relevant skills.
 
@@ -36,7 +36,7 @@
 1. **NEVER work on `main`**. Check branch: `git branch`. Create feature branch immediately if on main.
 2. **Session logging required**. Every session creates a log in `session_logs/`.
 3. **Zero-Trust Drafting**: All generated clauses MUST be cross-referenced against `data/playbooks/`.
-4. **XML-First Modification**: Use `tools/xml_editor.py` (when implemented) for Word docs. Do NOT use standard text extraction if it strips formatting.
+4. **XML-First Modification**: Use `tools/xml_editor.py` for Word docs. Do NOT use standard text extraction if it strips formatting.
 5. **Mandatory Adversarial Review**: Drafts are incomplete without a secondary critique phase.
 
 <!-- ⚠️ TEMPLATE NOTE: Add project-specific critical rules here -->

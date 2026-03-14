@@ -22,11 +22,11 @@
 ### Project-Specific "NEVER" Rules
 <!-- ⚠️ TEMPLATE NOTE: Add your project's critical constraints here -->
 
-**Example constraints (replace with yours):**
+**Project constraints:**
 - Never commit secrets or API keys
-- Never modify database schemas without migration
 - Never push directly to `main`
-- Never skip tests before committing
+- Never generate clause language without grounding it in `data/playbooks/`
+- Never bypass adversarial review for risk-sensitive drafting or audit changes
 
 ---
 
@@ -59,7 +59,7 @@ Load `.agent/skills/start-session/SKILL.md` to:
 
 Load `.agent/skills/end-session/SKILL.md` to:
 1. Create session log in `session_logs/MM-DD-YYYY/N - Title.md`
-2. Run health check: `.agent/workflows/health-check.sh`
+2. Follow health check workflow: `.agent/workflows/health-check.md`
 3. Update `docs/implementation_schedule.md` if tasks completed
 4. Propose commit message (don't commit without approval)
 5. Document handoff for next session
@@ -72,13 +72,13 @@ Load `.agent/skills/end-session/SKILL.md` to:
 
 <!-- ⚠️ TEMPLATE NOTE: Update this section with your project specifics -->
 
-This is a **Vibe Coding template** for AI-assisted development. It provides:
+This is the **Lex-Kitch** repository for AI-assisted legal-engineering work. It provides:
 - Multi-tool AI guidance (Claude Code, Gemini, Codex, Antigravity)
 - Session management workflows
 - Quality gates and guardrails
 - Development standards and checklists
 
-**Technologies:** Python 3.10+ · UV · Ruff · Pytest · MkDocs
+**Technologies:** Python 3.10+ · UV · Typer · Ruff · Pytest · MkDocs
 
 ### Essential Commands
 
@@ -91,7 +91,7 @@ uv run ruff format . && uv run ruff check .
 uv run pytest
 
 # Health check (before commits)
-sh .agent/workflows/health-check.sh
+cat .agent/workflows/health-check.md
 ```
 
 **See `.codex/QUICKSTART.md` for full command reference.**

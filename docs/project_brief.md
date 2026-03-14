@@ -1,37 +1,24 @@
 # Project Brief
 
-## Project Name:
-Vibe Coding Data Science Template
+## Project Name
 
-## Overview:
-The Vibe Coding Data Science Template delivers a production-ready starting point for analytics and machine-learning teams, bundling opinionated tooling, documentation, and automation so projects launch with consistent quality, observability, and reproducibility from day one.
+Lex-Kitch
 
-## Key Objectives:
-- Provide a fully configured repository skeleton aligned with the Vibe Coding System.
-- Enable automated quality gates (linting, testing, security scans) that run locally and in CI.
-- Document workflows, checklists, and decision logs that keep AI + human collaborators aligned.
+## Overview
 
-## Target Audience:
-Data science leads and platform teams who need a reusable, automated foundation for new analytics or ML initiatives.
+Lex-Kitch turns legal drafting and review into a repeatable engineering workflow. The framework
+anchors clause generation and audit outputs to approved playbooks, preserves `.docx` fidelity by
+editing OpenXML directly, and requires adversarial review before work is considered complete.
 
-## Key Features/Deliverables:
-- Ready-to-use repo with Prefect flows, data/model stubs, tests, and CI pipeline.
-- Comprehensive documentation site covering standards, playbooks, and templates.
-- Session logging and governance framework to coordinate human and AI contributors.
+## Objectives
 
-## Success Metrics:
-- New projects can adopt the template and run all checks within one working day.
-- CI pipeline remains green across template updates and downstream forks.
-- Documentation stays current (≤1 week lag) with changes recorded in changelog and session logs.
+- Preserve Word formatting while making tracked redlines programmatically.
+- Ground drafting and audit behavior in approved firm playbooks.
+- Enforce a master deal sheet as the source of truth for matter-specific facts.
+- Add deterministic adversarial review before any output is treated as reliable.
 
-## Timeline (High-Level):
-- **Start Date:** 2025-11-04
-- **Target Completion:** 2026-01-31
+## Current Audience
 
-## Stakeholders:
-- Connor Kitchings — Project Lead & Maintainer
-- DataOps Working Group — Validates ingestion, schemas, and data quality patterns
-- DevEx Guild — Owns CI automation and tooling upgrades
-
-## Contact:
-Connor Kitchings (GitHub: `connorkitchings`)
+- Legal engineers building document tooling.
+- Lawyers or ops teams validating risk-sensitive clause changes.
+- AI-assisted drafting workflows that need stronger controls than free-form generation.

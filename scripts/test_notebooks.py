@@ -1,15 +1,15 @@
-# scripts/test_notebooks.py
-
 import os
 import sys
 
-import nbformat
-from nbconvert.preprocessors import ExecutePreprocessor
+__test__ = False
 
 NOTEBOOK_DIR = "notebooks"
 
 
 def main():
+    import nbformat
+    from nbconvert.preprocessors import ExecutePreprocessor
+
     notebook_files = [
         os.path.join(NOTEBOOK_DIR, f)
         for f in os.listdir(NOTEBOOK_DIR)

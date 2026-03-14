@@ -1,8 +1,8 @@
 """
-Structured Logging for Vibe Coding
-==================================
-This module provides a logger that outputs structured logs (Key=Value or JSON)
-optimized for AI Agents to parse.
+Structured Logging for Lex-Kitch
+================================
+This module provides a logger that outputs structured logs (key=value)
+optimized for AI agents to parse.
 
 Usage:
     from src.utils.agent_logging import agent_logger
@@ -64,7 +64,7 @@ class AgentFormatter(logging.Formatter):
         return f"{prefix} {msg}{extra_str}"
 
 
-def setup_logger(name="vibe-agent"):
+def setup_logger(name="lex-kitch-agent"):
     logger = logging.getLogger(name)
     logger.setLevel(logging.INFO)
 
@@ -81,7 +81,6 @@ def setup_logger(name="vibe-agent"):
 agent_logger = setup_logger()
 
 if __name__ == "__main__":
-    # Demo
     agent_logger.info("System initialized")
     agent_logger.info("Processing file", step="PARSING", file="data.csv", size="10MB")
     agent_logger.warning("Rate limit approaching", step="API", limit=100, remaining=5)

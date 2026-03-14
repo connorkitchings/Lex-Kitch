@@ -101,7 +101,7 @@ uv run ruff format .
 Execute the health check workflow:
 
 ```bash
-sh .agent/workflows/health-check.sh
+cat .agent/workflows/health-check.md
 ```
 
 **If health check fails:**
@@ -178,7 +178,7 @@ Before ending session, confirm:
 
 ## Health Check Failures
 
-If `.agent/workflows/health-check.sh` fails:
+If the health check workflow surfaces failures:
 
 **Linting failures:**
 ```bash

@@ -38,6 +38,13 @@
 **Outputs**: Audit report with risk levels and verified fallback language
 **Use when**: Reviewing commercial lease agreements
 
+### msa-audit
+**Path**: `.agent/skills/msa-audit/SKILL.md`
+**Purpose**: Audit a Master Services Agreement to identify, extract, and flag high-risk terms
+**Triggers**: "msa audit", "master services agreement", "review msa", "audit msa"
+**Outputs**: Audit report with risk levels and verified fallback language
+**Use when**: Reviewing Master Services Agreements
+
 ### database-migration
 **Path**: `.agent/skills/database-migration/SKILL.md`
 **Purpose**: Create and apply database migrations safely using Alembic
@@ -196,7 +203,7 @@ Skills should be:
 - Agent guidance: `AGENTS.md`
 - Start session: `.agent/skills/start-session/SKILL.md`
 - End session: `.agent/skills/end-session/SKILL.md`
-- Health check: `.agent/workflows/health-check.sh`
+- Health check: `.agent/workflows/health-check.md`
 
 ---
 
