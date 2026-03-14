@@ -24,6 +24,20 @@
 
 ## Development Skills
 
+### linguistic-mimic
+**Path**: `.agent/skills/linguistic-mimic/SKILL.md`
+**Purpose**: Dynamically adapt clauses to match the linguistic style and defined terms of the document
+**Triggers**: "linguistic mimicry", "match tone", "adapt clause", "rewrite clause"
+**Outputs**: Rewritten clauses that match document style but preserve legal substance
+**Use when**: Inserting 'Gold Standard' clauses into third-party drafts
+
+### commercial-lease-audit
+**Path**: `.agent/skills/commercial-lease-audit/SKILL.md`
+**Purpose**: Audit a commercial lease agreement to identify, extract, and flag high-risk terms
+**Triggers**: "lease audit", "commercial lease", "audit lease", "review lease"
+**Outputs**: Audit report with risk levels and verified fallback language
+**Use when**: Reviewing commercial lease agreements
+
 ### database-migration
 **Path**: `.agent/skills/database-migration/SKILL.md`
 **Purpose**: Create and apply database migrations safely using Alembic

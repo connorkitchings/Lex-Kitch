@@ -6,33 +6,28 @@
 
 ## Project Snapshot
 
-**Vibe Coding Template**: Multi-tool AI-assisted development template
-**Stack**: Python 3.10+ · UV · Ruff · Pytest · MkDocs
-**Status**: 🟢 Template Ready (2026-02-11)
+**Lex-Kitch**: Agentic legal-engineering framework.
+**Stack**: Python 3.10+ · UV · Typer · OpenXML (`python-docx`/`lxml`)
+**Status**: 🟢 Initializing Lex-Kitch Architecture (2026-03-14)
 
 ### Current State
 
-<!-- ⚠️ TEMPLATE NOTE: Update this section with your project status -->
-
-- **Version**: 2.0 (Multi-Tool)
-- **Current Focus**: Template ready for new projects
-- **Next Milestone**: Adapt for specific project use
-- **Previous**: MADE system removed, lean multi-tool template created
+- **Version**: 0.1.0 (Lex-Kitch Alpha)
+- **Current Focus**: Building the XML-First Muscle and Ground Truth Playbooks
+- **Next Milestone**: Implementing the Adversarial Loop
+- **Previous**: Transitioned from generic Vibe-Coding to legal-engineering framework
 
 ## Recent Activity
-- Implemented `vibe-sync` CLI for session automation.
+- Redefined Agent Roles for Legal Engineering (Senior Partner, Legal Engineer, Adversarial Reviewer)
+- Scaffolded commercial lease audit skill
 
 ### Architecture
 
-<!-- ⚠️ TEMPLATE NOTE: Update with your project architecture -->
-
-**Template provides:**
-- Multi-tool AI guidance (Claude Code, Gemini CLI, Codex CLI, Antigravity)
-- Session management workflows
-- Quality gates and guardrails
-- Development standards
-- Testing framework
-- Documentation structure
+**Lex-Kitch provides:**
+- **Zero-Trust Drafting**: Assembly of verified legal logic over creative generation.
+- **XML-First Document Manipulation**: Direct interaction with `.docx` OpenXML to preserve styles.
+- **Adversarial Review Engine**: Mandatory multi-agent QA workflows.
+- Agentic role-based session management.
 
 ---
 
@@ -40,9 +35,9 @@
 
 1. **NEVER work on `main`**. Check branch: `git branch`. Create feature branch immediately if on main.
 2. **Session logging required**. Every session creates a log in `session_logs/`.
-3. **Health checks before commits**. Run: `.agent/workflows/health-check.md`
-4. **No secrets in code**. Use environment variables and config files.
-5. **Tests required**. Every feature needs tests. Every bug needs regression test.
+3. **Zero-Trust Drafting**: All generated clauses MUST be cross-referenced against `data/playbooks/`.
+4. **XML-First Modification**: Use `tools/xml_editor.py` (when implemented) for Word docs. Do NOT use standard text extraction if it strips formatting.
+5. **Mandatory Adversarial Review**: Drafts are incomplete without a secondary critique phase.
 
 <!-- ⚠️ TEMPLATE NOTE: Add project-specific critical rules here -->
 

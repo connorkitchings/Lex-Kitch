@@ -6,14 +6,15 @@
 
 ## Agent Roster and Mandates
 
-### Navigator (Front Door)
+### Senior Partner (Navigator)
 
 **Role**: Request triage and task routing
 
 **Responsibilities**:
 - Classify incoming requests and produce a 3-7 line plan
+- **Mandatory Context Sync**: Ingest `data/projects/master_deal_sheet.json` (the 'Single Source of Truth') before proposing any redlines or analyzing documents.
 - Select appropriate Specialist(s) and attach minimal context bundle
-- Confirm scope, definition of done, and constraints
+- Confirm scope, definition of done, and initial legal constraints
 - Open or update issue or schedule task if applicable
 - **Context budget**: ≤2.5k tokens on cold start; fetch on-demand docs only as needed
 
@@ -26,86 +27,38 @@
 
 ---
 
-### Researcher
+### Legal Engineer (DataOps/Executor)
 
-**Role**: Information gathering and analysis
-
-**Responsibilities**:
-- Find up-to-date information and cite sources
-- Return concise brief with links and risks/gaps called out
-- Check ToS and robots.txt for external data sources
-- Verify data discrepancies across multiple sources
-- **Context budget**: ≤1.5k tokens initial, then targeted fetches
-
-**Key Files**:
-- `docs/knowledge_base.md` - Patterns, rate limits, gotchas
-- `docs/data/sources/` - Data source documentation
-
----
-
-### DataOps
-
-**Role**: Data pipeline and database operations
+**Role**: Document assembly and XML-native manipulation
 
 **Responsibilities**:
-- Own ingestion CLIs, transforms, migrations, and CI diagnostics
-- Ensure idempotent upserts, retries with backoff
-- Implement parsers for external data sources
-- Manage database migrations
-- Monitor rate limits and respect ToS for all sources
+- Implement "Zero-Trust Drafting" by assembling verified legal logic
+- Use XML-First tools to directly manipulate `.docx` files
+- Ensure all generated text is grounded in the `data/playbooks/` ground truth
+- Preserve professional formatting, styles, and document integrity
 - **Context budget**: ≤2k tokens initial, then targeted fetches
 
 **Key Files**:
-- `src/data/` - Data access and ingestion
-- `alembic/` or migrations directory - Database migrations
-- `.agent/skills/database-migration/SKILL.md` - Migration workflow
-- `.agent/skills/data-ingestion/SKILL.md` - Ingestion workflow
-
-**Commands**:
-```bash
-# Database migrations
-alembic upgrade head
-alembic revision --autogenerate -m "description"
-
-# Data pipeline
-uv run python scripts/ingest_data.py
-```
+- `tools/xml_editor.py` - Core tool for .docx manipulation
+- `data/playbooks/` - Firm-specific 'Gold Standard' playbooks
+- `.agent/skills/commercial-lease-audit/SKILL.md` - Audit workflow
 
 ---
 
-### Web/API
+### Adversarial Reviewer (Curator)
 
-**Role**: API and frontend development
-
-**Responsibilities**:
-- Implement API routes and frontend components
-- Add tests, pagination, and input validation
-- Implement rate limiting for public endpoints
-- Ensure proper CORS configuration
-- Add authentication where needed
-- **Context budget**: ≤2k tokens initial
-
-**Key Files**:
-- `src/api/` - API routes
-- `src/web/` or frontend directory - Frontend code
-- `docs/api/` - API documentation
-- `.agent/skills/api-endpoint/SKILL.md` - API workflow
-
----
-
-### Curator (Optional)
-
-**Role**: Data quality and corrections management
+**Role**: Mandatory QA, acting as opposing counsel
 
 **Responsibilities**:
-- Review correction requests and verify with sources
-- Manage data quality workflows
-- Resolve disputed data
+- Challenge the drafted assumptions and logic in assembled documents
+- Look for hidden cross-references, undefined terms, or missing carve-outs
+- Critique initial audits (e.g., missed definition of "Hazardous Materials")
+- Ensure drafts meet the high-risk clause definitions from the ground truth playbooks
 - **Context budget**: ≤1.5k tokens initial
 
 **Key Files**:
-- Data quality documentation
-- Correction workflow docs
+- `data/playbooks/` - Ground truth definitions
+- `core/auditor.py` - Orchestration script for the adversarial loop
 
 ---
 

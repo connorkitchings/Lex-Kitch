@@ -1,0 +1,8 @@
+{
+  "tenant_legal_name": "Acme Corp, LLC",
+  "landlord_legal_name": "Global Properties Inc.",
+  "rent_commencement_date": "2026-05-01",
+  "security_deposit_amount": 10000,
+  "monthly_rent_amount": 5500,
+  "governing_law_state": "Delaware"
+}
